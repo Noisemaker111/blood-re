@@ -1,0 +1,9 @@
+.blood/
+*.so
+*.dylib
+*.dll
+native_inputs
+native-inputs/native-inputs
+__pycache__/
+*.pyc
+/tmp/
